@@ -2,9 +2,9 @@
 
 <p>Creative Professional & Python Developer</p>
 
-<p>With over 20 years in the creative sector, I possess extensive expertise in graphic design for the e-commerce, art, and architecture industries. My journey has evolved from traditional art and design to bridging the gap between creative workflows and technology.</p>
+<p>I have over 20 years of experience in the creative sector, with extensive expertise in graphic design for e-commerce, visual arts, and architecture. My journey has evolved from traditional art and design to bridging the gap between creative workflows and technology.</p>
 
-<p>Currently, I specialize in automating photo editing processes and enhancing productivity through programming, focusing on solving complex operational challenges and building custom tools.</p>
+<p>Currently, I am working on projects involving the automation of photo editing processes and enhancing productivity through programming, focusing on solving complex operational challenges and building custom tools.</p>
 
 
 <!---

@@ -2,16 +2,16 @@
 
 **Creative Professional & Python Developer**
 ---
-I have over 20 years of experience in the creative sector, with extensive expertise in graphic design for e-commerce, visual arts, and architecture. My journey has evolved from traditional art and design to bridging the gap between creative workflows and technology. 
-Currently, I am working on projects involving the automation of photo editing processes and enhancing productivity through programming, focusing on solving complex operational challenges and building custom tools.
+For over 20 years, I have been delivering projects across e-commerce, visual arts, and architecture. Currently, I work as a Product Postproduction Team Leader at one of the leading e-commerce companies, building custom tools to solve operational challenges and boost productivity across photo studio and retouching processes.
 
 ---
 
 ### Courses & Certificates:
 
-* **Ai course : Generative AI Leader** | non-credit Professional Certificate | 2026
+* **Claude Code: Software Engineering with Generative AI Agents | course | 2026
+* **Generative AI Leader** | non-credit Professional Certificate | 2026
 * **Web Development Basics:** HTML, CSS, JavaScript | web.dev | online course | 2025
-* **Python: Praktyczny Python** | (Practical Python) | Certified Course | 2023
+* **Praktyczny Python** | (Practical Python) | Certified Course | 2023
 * **Creative Skills for Innovation** | Full-day Workshop & Certificate (PFR & Google) | 2019
 
 ---

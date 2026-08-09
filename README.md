@@ -8,7 +8,7 @@ For over 20 years, I have been delivering projects across e-commerce, visual art
 
 ### Courses & Certificates:
 
-* **Claude Code: Software Engineering with Generative AI Agents | course | 2026
+* Claude Code: Software Engineering with Generative AI Agents | course | 2026
 * **Generative AI Leader** | non-credit Professional Certificate | 2026
 * **Web Development Basics:** HTML, CSS, JavaScript | web.dev | online course | 2025
 * **Praktyczny Python** | (Practical Python) | Certified Course | 2023
